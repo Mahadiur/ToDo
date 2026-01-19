@@ -1,0 +1,42 @@
+body{
+    padding: 0px;
+    margin: 0px;
+}
+
+.custom_bg{
+    background-color: black;
+    color: white;
+}
+
+.heading{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 20px;
+   font-size: x-large;
+}
+
+.taskbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    border: 3px;
+    border-style: dotted;
+    border-color: white;
+    width: 100%;
+}
+
+
+.untask{
+    background-color: green;
+    width: 400px;
+    height: 400px;
+}
+.comtask{
+    background-color: aquamarine;
+    width: 400px;
+    height: 400px;
+}
+
+
